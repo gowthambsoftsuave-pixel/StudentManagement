@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ClassLibrary1/StudentManagement.Models.csproj" />
+  <Project Path="StudentManagement.BLL/StudentManagement.BLL.csproj" />
+  <Project Path="StudentManagement.DAL/StudentManagement.DAL.csproj" />
+  <Project Path="StudentManagement/StudentManagement.csproj" />
+</Solution>
